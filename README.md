@@ -1,3 +1,5 @@
+
+
 # Trophies
 
 Trophy list of zero-day vulnerabilities discovered
@@ -22,7 +24,7 @@ Trophy list of zero-day vulnerabilities discovered
 * [Lotos HTTP Server Use-after-free in static inline char *buffer_end(const buffer_t *pb) at buffer.h (CVE-2024-24343)](https://www.cve.org/CVERecord?id=CVE-2024-24343)
 * [Pico HTTP Server Null Pointer Dereference void respond(int slot) at httpd.c (CVE-2024-24340)](https://www.cve.org/CVERecord?id=CVE-2024-24340)
 * [Pico HTTP Server Off-by-one buffer overflow in void respond(int slot) at httpd.c (CVE-2024-24342)](https://www.cve.org/CVERecord?id=CVE-2024-24342)
-* [Cherry HTTP server remote stack buffer overflow vulnerability in handle_request() at http.c (CVE-2024-22086)](https://www.cve.org/CVERecord?id=CVE-2024-22086)
+* [Cherry HTTP server remote stack buffer overflow vulnerability in handle_request() at http.c, line 54 (CVE-2024-22086)](https://www.cve.org/CVERecord?id=CVE-2024-22086)
 * [Pico HTTP server remote stack buffer overflow in void route() at main.c (CVE-2024-22087)](https://www.cve.org/CVERecord?id=CVE-2024-22087)
 * [Lotos HTTP server use-after-free in static inline size_t buffer_avail(const buffer_t *pb) at buffer.h (CVE-2024-22088)](https://www.cve.org/CVERecord?id=CVE-2024-22088)
 * [ehttp commit 716ff7a Use-after-free in read_func(void*) at epoll_socket.cpp (CVE-2023-52266)](https://www.cve.org/CVERecord?id=CVE-2023-52266)
