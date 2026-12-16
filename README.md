@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./Halcyonic-Research-Trophy.png" alt="Halcyonic Research Trophy" width="320">
+  <img src="./Halcyonic-Research-Trophy.svg" alt="Halcyonic Research Trophy" width="320">
 </p>
 
 <h1 align="center">Trophies</h1>
